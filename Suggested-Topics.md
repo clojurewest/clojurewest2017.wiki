@@ -1,4 +1,4 @@
-If you have an idea for a talk you would like to see someone give at [Clojure/west](2017.clojurewest.org), please list it here! Speakers should feel free to draw from this list of topics. Contact events@cognitect.com with any questions.
+If you have an idea for a talk you would like to see someone give at [Clojure/west](http://clojurewest.org/), please list it here! Speakers should feel free to draw from this list of topics. Contact events@cognitect.com with any questions.
 
 If you support the idea, increase the counter by 1 :)
 
