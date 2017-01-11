@@ -7,5 +7,5 @@ Add your idea here!
 * How to introduce Clojure into your company 
 * How to find the right Clojure library for your needs 
 * How to do basic data structures (stacks, queues, trees etc.) and algorithms (sorts, searches) using Clojure 
-* How to transition from someone who finally gets the syntax to actually write useful application code 
-* How to write a non trivial application from start to finish using Clojure/Clojurescript/Datomic (something similar to the famous Petstore example).
+* How to transition from someone who finally gets the syntax to actually writing useful application code 
+* How to write a nontrivial application from start to finish using Clojure/Clojurescript/Datomic (something similar to the famous Petstore example).
