@@ -59,7 +59,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Oregon Museum of Science and Industry](http://www.omsi.edu) (great for kids)
 * [Mt. Tabor Park](https://www.portlandoregon.gov/parks/finder/index.cfm?PropertyID=275&action=ViewPark)
 * Other Ideas:
-** Crystal Springs Rhododendron Garden
+  * Crystal Springs Rhododendron Garden
 ** Leach Botanical Garden
 ** Hike at Audubon Society of Portland Sanctuary
 ** Hike to the Stone House at Forest Park
