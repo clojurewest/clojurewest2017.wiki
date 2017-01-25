@@ -31,7 +31,8 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Proper Eats](https://propereats.wordpress.com/menu/)
 * [The Bye and Bye](http://www.thebyeandbye.com)
 * [And Cafe](http://andcafepdx.com) (breakfast/lunch)
-* [Back to Eden Bakery](http://www.backtoedenbakery.com) Incredible vegan and gluten-free desserts
+* [Back to Eden Bakery](http://www.backtoedenbakery.com)
+* [Petunia's Pies & Pastries](http://petuniaspiesandpastries.com)
 
 #### Pizza
 *
