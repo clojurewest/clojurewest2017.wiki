@@ -60,15 +60,15 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Mt. Tabor Park](https://www.portlandoregon.gov/parks/finder/index.cfm?PropertyID=275&action=ViewPark)
 * Other Ideas:
   * Crystal Springs Rhododendron Garden
-** Leach Botanical Garden
-** Hike at Audubon Society of Portland Sanctuary
-** Hike to the Stone House at Forest Park
-** Trolley (10th/11th streets from SW to NW)
-** Walk along the Willamette Riverfront Park
-** Soak at Salmon Street Springs
-** Pioneer Square
-** Keller Fountain, SW 3rd & Clay
-** Teacher's Fountain
+  * Leach Botanical Garden
+  * Hike at Audubon Society of Portland Sanctuary
+  * Hike to the Stone House at Forest Park
+  * Trolley (10th/11th streets from SW to NW)
+  * Walk along the Willamette Riverfront Park
+  * Soak at Salmon Street Springs
+  * Pioneer Square
+  * Keller Fountain, SW 3rd & Clay
+  * Teacher's Fountain
 
 
 #### Getting around Portland
