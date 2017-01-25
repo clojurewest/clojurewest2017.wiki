@@ -3,22 +3,34 @@
 Help your fellow attendees find awesome ways to eat, drink and be merry while visiting Portland for [Clojure/west](www.clojurewest.org)!
 
 #### Food & Drinks
-*
-
-#### Food Trucks
-*
-
-#### Breakfast
-*
-
-#### Lunch
-*
-
-#### Dinner
 * 
 
+#### Food Trucks
+* 
+
+#### Breakfast
+* 
+
+#### Lunch
+* 
+
+#### Dinner
+* [Mother's Bistro](http://www.mothersbistro.com) (get there early for breakfast)
+* [Deschutes Brewery](https://www.deschutesbrewery.com)
+* [Q](http://q-portland.com)
+
+
 #### Vegan & Vegetarian
-*
+* [Vegan Restaurant Suggestions](http://pdx.eater.com/maps/an-epic-look-at-portlands-21-favorite-vegan-dishes)
+* [The Native Bowl](http://thenativebowl.com/menu.html)
+* [The Whole Bowl](http://www.thewholebowl.com) (various locations)
+* [Here After](http://hereafterpdx.com)
+* [Portobello] (http://portobellopdx.com) Amazing Italian food
+* [Prasad](https://www.prasadpdx.com/home)
+* [Harlow](http://www.harlowpdx.com)
+* [Proper Eats](https://propereats.wordpress.com/menu/)
+* [The Bye and Bye](http://www.thebyeandbye.com)
+* [And Cafe](http://andcafepdx.com) (breakfast/lunch)
 
 #### Pizza
 *
@@ -30,16 +42,34 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 *
 
 #### Unique Places
-*
+* [Saturday Market](http://www.portlandsaturdaymarket.com) (if you stay Saturday morning)
+* [Powell’s Bookstore](http://www.powells.com)
 
 #### Coffee
-*
+* Fancy coffee is everywhere. If you're unaware of what to try, order a "single origin pour over" or a "cold brew nitro" -- it may be pricey but worth trying.
 
 #### Music
-*
+* 
 
 #### Sights and Things to Do
-*
+* [Half-day trip to the closer of the waterfalls](http://www.travelportland.com/article/waterfalls-near-portland/) — visit 1-3 depending on how long stay at each/etc.
+*  Trip to the coast (maybe 1.5 hr drive?)— Cannon Beach (Haystack rock and tide pools), Seaside, Astoria, Newport.
+* [Japanese Garden](http://japanesegarden.com)
+* [Oregon Zoo](http://www.oregonzoo.org)
+* [Oregon Museum of Science and Industry](http://www.omsi.edu) (great for kids)
+* [Mt. Tabor Park](https://www.portlandoregon.gov/parks/finder/index.cfm?PropertyID=275&action=ViewPark)
+* Other Ideas:
+** Crystal Springs Rhododendron Garden
+** Leach Botanical Garden
+** Hike at Audubon Society of Portland Sanctuary
+** Hike to the Stone House at Forest Park
+** Trolley (10th/11th streets from SW to NW)
+** Walk along the Willamette Riverfront Park
+** Soak at Salmon Street Springs
+** Pioneer Square
+** Keller Fountain, SW 3rd & Clay
+** Teacher's Fountain
+
 
 #### Getting around Portland
-*
+* 
