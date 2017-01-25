@@ -54,6 +54,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 #### Sights and Things to Do
 * [Half-day trip to the closer of the waterfalls](http://www.travelportland.com/article/waterfalls-near-portland/) — visit 1-3 depending on how long stay at each/etc.
 *  Trip to the coast (maybe 1.5 hr drive?)— Cannon Beach (Haystack rock and tide pools), Seaside, Astoria, Newport.
+* [Columbia River Gorge](http://traveloregon.com/cities-regions/columbia-river-gorge/) Half to full day trip depending on activites
 * [Japanese Garden](http://japanesegarden.com)
 * [Oregon Zoo](http://www.oregonzoo.org)
 * [Oregon Museum of Science and Industry](http://www.omsi.edu) (great for kids)
