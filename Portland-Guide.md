@@ -12,7 +12,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * 
 
 #### Lunch
-* 
+* [Los Gorditos](http://www.losgorditospdx.com) (Davis St location .5 miles from hotel)
 
 #### Dinner
 * [Mother's Bistro](http://www.mothersbistro.com) (get there early for breakfast)
@@ -33,6 +33,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [And Cafe](http://andcafepdx.com) (breakfast/lunch)
 * [Back to Eden Bakery](http://www.backtoedenbakery.com)
 * [Petunia's Pies & Pastries](http://petuniaspiesandpastries.com)
+* [Los Gorditos](http://www.losgorditospdx.com) (Davis St location .5 miles from hotel)
 
 #### Pizza
 *
