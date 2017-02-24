@@ -29,3 +29,10 @@ I have recently [released](https://anmonteiro.com/2016/11/the-fastest-clojure-re
 
 I'd like to go over some basic Lumo features, how it integrates in the current ecosystem and how it could benefit a Clojure(Script) developer's workflow, as well as delve a little deeper into what powers Lumo and makes it so fast to boot: techniques such as heap snapshotting, bundling the single binary, and its usage of the self-hosted compiler. If we have time, I'll also share my plans for its future.
 * **Interest:** @tony.kay
+
+<a name="who-om-next"/>
+### Why Om Next/Untangled
+
+* **Hosted by:** Tony Kay
+* **Description:** Many people ask the question "Why would I use Om Next instead of X, when X looks so much easier?" In this session I'll compare and contrast Om Next (when used with Untangled) with other popular Clojurescript technologies.
+* **Interest:** 
