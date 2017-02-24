@@ -31,7 +31,7 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * **Interest:** @tony.kay
 
 <a name="who-om-next"/>
-### Why Om Next/Untangled
+### Why Om Next/Untangled?
 
 * **Hosted by:** Tony Kay
 * **Description:** Many people ask the question "Why would I use Om Next instead of X, when X looks so much easier?" In this session I'll compare and contrast Om Next (when used with Untangled) with other popular Clojurescript technologies.
