@@ -30,4 +30,4 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 
 * **Hosted by:** [António Monteiro](https://twitter.com/anmonteiro90)
 * **Description:** ...
-* **Interest:** Add your ID here if interested
+* **Interest:** @tony.kay
