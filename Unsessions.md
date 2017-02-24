@@ -28,7 +28,7 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 I have recently [released](https://anmonteiro.com/2016/11/the-fastest-clojure-repl-in-the-world/) Lumo, a new, cross-platform, standalone ClojureScript environment that boots instantly and has out-of-the-box access to the entire Node.js ecosystem. It is useful for scripting in ClojureScript, and can also compile [ClojureScript projects](https://anmonteiro.com/2017/02/compiling-clojurescript-projects-without-the-jvm) (with Closure Compiler optimizations).
 
 I'd like to go over some basic Lumo features, how it integrates in the current ecosystem and how it could benefit a Clojure(Script) developer's workflow, as well as delve a little deeper into what powers Lumo and makes it so fast to boot: techniques such as heap snapshotting, bundling the single binary, and its usage of the self-hosted compiler. If we have time, I'll also share my plans for its future.
-* **Interest:** @tony.kay
+* **Interest:** @tony.kay @timothypratley
 
 <a name="who-om-next"/>
 ### Why Om Next/Untangled?
