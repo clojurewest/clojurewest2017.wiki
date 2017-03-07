@@ -36,3 +36,9 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * **Hosted by:** Tony Kay
 * **Description:** In my main conference talk I'll have little time to show very many pragmatic examples of testing. In this session I'll give more in-depth examples of testing that show how I go about applying various techniques when testing different scenarios. In particular I'll walk through a database test (particularly the infrastructure *around* the tests), demonstrate the utility of `clojure.spec` in relation to unit testing, and compare-and-contrast some generative tests with more traditional behavioral techniques. I'll primarily be using Untangled Spec, Clojure Spec, and `test.check`.  I'll also give more detail on things that can help with some of the human factors that make creating and maintaining tests difficult. 
 * **Interest:** 
+
+<a name="cortex"/>
+### Machine Learning in Clojure with Cortex
+
+* **Hosted by:** Team ThinkTopic
+* **Description:** Cortex is a new open source library that brings GPU accelerated deep neural networks to Clojure.  In this unsession we will do a short demo of training and using a neural network, and then we can talk about machine learning with the group, get example projects running on your own machines, and discuss the project roadmap over beers.
