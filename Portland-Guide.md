@@ -34,6 +34,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Back to Eden Bakery](http://www.backtoedenbakery.com)
 * [Petunia's Pies & Pastries](http://petuniaspiesandpastries.com)
 * [Los Gorditos](http://www.losgorditospdx.com) (Davis St location .5 miles from hotel)
+* [Blossoming Lotus](http://www.blpdx.com/) (1713 NE 15TH Avenue Portland, OR)
 
 #### Pizza
 *
