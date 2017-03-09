@@ -3,7 +3,7 @@
 Help your fellow attendees find awesome ways to eat, drink and be merry while visiting Portland for [Clojure/west](www.clojurewest.org)!
 
 #### Food & Drinks
-* 
+* [Rogue Distillery and Public House](http://www.rogue.com/roguemeetinghalls/) (1339 NW Flanders, Portland, OR)
 
 #### Food Trucks
 * 
