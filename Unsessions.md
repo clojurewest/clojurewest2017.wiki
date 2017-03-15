@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 ## Proposals
 
 ### Let’s Grow the Clojure Community
-* **Hosted by:** Kim Crayton
+* **Hosted by:** [Kim Crayton](https://twitter.com/KimCrayton1)
 * **Description:** "Let’s come together and discuss how we can attract more people to programming in general and Clojure specifically. Learn strategies that you can use to build the Clojure community in your own backyard and beyond." An opportunity to continue the conversation that was started at that day's panel discussion.
 * **Interest:** Add your ID here if interested
 
