@@ -38,3 +38,16 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 
 * **Hosted by:** Team ThinkTopic
 * **Description:** Cortex is a new open source library that brings GPU accelerated deep neural networks to Clojure.  In this unsession we will do a short demo of training and using a neural network, and then we can talk about machine learning with the group, get example projects running on your own machines, and discuss the project roadmap over beers.
+
+### Missing Pieces
+
+* **Hosted by:** [Michael Gaare](https://github.com/mgaare)
+* **Description:** Clojure has a pretty great ecosystem, but it's far from complete! Let's have a discussion about what's missing and maybe kick around some ideas about how we could fill in those gaps. Some things that come to mind:
+
+* Tools and architecture to organize large systems
+* Big data tools
+* ETL tools
+* Machine learning (although looks like Cortex, from the above unsession, might be helping!)
+* Error handling beyond exceptions
+
+* **Interest:** Add your ID here if interested
