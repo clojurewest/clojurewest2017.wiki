@@ -32,12 +32,13 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 I have recently [released](https://anmonteiro.com/2016/11/the-fastest-clojure-repl-in-the-world/) Lumo, a new, cross-platform, standalone ClojureScript environment that boots instantly and has out-of-the-box access to the entire Node.js ecosystem. It is useful for scripting in ClojureScript, and can also compile [ClojureScript projects](https://anmonteiro.com/2017/02/compiling-clojurescript-projects-without-the-jvm) (with Closure Compiler optimizations).
 
 I'd like to go over some basic Lumo features, how it integrates in the current ecosystem and how it could benefit a Clojure(Script) developer's workflow, as well as delve a little deeper into what powers Lumo and makes it so fast to boot: techniques such as heap snapshotting, bundling the single binary, and its usage of the self-hosted compiler. If we have time, I'll also share my plans for its future.
-* **Interest:** @tony.kay @timothypratley @jreighley @thos37
+* **Interest:** @tony.kay @timothypratley @jreighley @thos37 @hby
 
 ### Machine Learning in Clojure with Cortex
 
 * **Hosted by:** Team ThinkTopic
 * **Description:** Cortex is a new open source library that brings GPU accelerated deep neural networks to Clojure.  In this unsession we will do a short demo of training and using a neural network, and then we can talk about machine learning with the group, get example projects running on your own machines, and discuss the project roadmap over beers.
+* **Interest:** @hby
 
 ### Missing Pieces
 
@@ -50,4 +51,4 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * Machine learning (although looks like Cortex, from the above unsession, might be helping!)
 * Error handling beyond exceptions
 
-* **Interest:** @scriptor
+* **Interest:** @scriptor @hby
