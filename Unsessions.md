@@ -19,6 +19,17 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 
 ## Proposals
 
+## Template
+
+
+<a name="anchor"/>
+### Little Compilers in Clojure
+
+* **Hosted by:** [Brian Beckman](https://twitter.com/lorentzframe)
+* **Description:** Let's talk about good idioms and techniques for little compilers. I have an example for Yakindu-to-C.
+* **Interest:** Add your ID here if interested
+
+
 ### [Let’s Grow the Clojure Community](http://2017.clojurewest.org/grow-the-clojure-community/)
 * **Hosted by:** [Kim Crayton](https://twitter.com/KimCrayton1)
 * **Description:** "Let’s come together and discuss how we can attract more people to programming in general and Clojure specifically. Learn strategies that you can use to build the Clojure community in your own backyard and beyond." An opportunity to continue the conversation that was started at that day's panel discussion.
