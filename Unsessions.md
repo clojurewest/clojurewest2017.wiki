@@ -50,4 +50,4 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * Machine learning (although looks like Cortex, from the above unsession, might be helping!)
 * Error handling beyond exceptions
 
-* **Interest:** Add your ID here if interested
+* **Interest:** @scriptor
