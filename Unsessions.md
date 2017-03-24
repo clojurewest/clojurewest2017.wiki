@@ -19,10 +19,6 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 
 ## Proposals
 
-## Template
-
-
-<a name="anchor"/>
 ### Little Compilers in Clojure
 
 * **Hosted by:** [Brian Beckman](https://twitter.com/lorentzframe)
