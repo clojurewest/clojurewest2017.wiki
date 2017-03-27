@@ -18,6 +18,11 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 ---
 
 ## Proposals
+### Wombats: The New BattleBots
+
+* **Hosted by:** [Emily Seibert](https://github.com/emilyseibert)
+* **Description:** I created a game along with two other developers that has a hefty Clojure stack: Datomic, AWS Lambda, Canvas and Re-frame. Join for a demo and an overview of our architecture! 
+* **Interest:** Add your ID here if interested
 
 ### Little Compilers in Clojure
 
