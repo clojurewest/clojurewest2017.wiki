@@ -50,6 +50,9 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 
 #### Coffee
 * Fancy coffee is everywhere. If you're unaware of what to try, order a "single origin pour over" or a "cold brew nitro" -- it may be pricey but worth trying.
+* A couple places to try within walking distance of the hotel:
+    * [Public Domain](http://www.publicdomaincoffee.com) (SW Broadway & Alder)
+    * [Courier](http://couriercoffeeroasters.com) (SW Oak near Powell's)
 
 #### Music
 * 
