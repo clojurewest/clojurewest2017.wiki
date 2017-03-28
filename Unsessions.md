@@ -13,7 +13,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 | Time | Room 1 | Room 2 | Room 3 (no a/v) |
 |--:|:--:|:--:|:--:|
 |7:30 pm| [Machine Learning in Clojure with Cortex](#cortex) | [Little Compilers in Clojure](#compilers) | [Let's Grow the Clojure Community](#grow) |
-|8:30 pm| [Lumo](#lumo) | [spec](#spec) |  |
+|8:30 pm| [Lumo](#lumo) | [spec](#spec) | (cont, if necessary) |
 |9:30 pm| [Wombats: The New BattleBots](#wombats) | OPEN | [Missing Pieces](#missingpieces) |
 
 ---
