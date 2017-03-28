@@ -25,7 +25,6 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [The Native Bowl](http://thenativebowl.com/menu.html)
 * [The Whole Bowl](http://www.thewholebowl.com) (various locations)
 * [Here After](http://hereafterpdx.com)
-* [Portobello] (http://portobellopdx.com) Amazing Italian food
 * [Prasad](https://www.prasadpdx.com/home)
 * [Harlow](http://www.harlowpdx.com)
 * [Proper Eats](https://propereats.wordpress.com/menu/)
