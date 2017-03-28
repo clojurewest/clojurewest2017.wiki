@@ -42,7 +42,23 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 *
 
 #### Drinks
-*
+##### Beer
+Portland is famous for its beer, with 116 breweries within a one-hour drive, according to the 
+[2017 Willamette Week Beer Guide](http://www.wweek.com/bars/beer/2017/02/28/welcome-to-the-portland-beer-guide/) (the paper version is still available at coffee shops and other newspaper-having places, pick one up if you're into beer).
+##### Wine
+The Willamette Valley south of Portland is great pinot noir country, and there a number of good wine bars and
+urban wineries where you can sample Oregon wines:
+* [Oregon Wines On Broadway](http://www.oregonwinesonbroadway.com) is a wine bar within close walking distance to the hotel
+* [Enso Winery](http://www.ensowinery.com/) is an urban winery with a great tasting room across the river on SE Stark St
+* [Teutonic Wines](https://teutonicwines.com), also in SE Portland, is the place to go if you German/Austrian-style Oregon wines and/or late 70s hard rock on vinyl
+##### Cider
+Washington and Oregon are orchard country, and hard cider is experiencing a renaissance. Local ciders are on tap
+in most bars, but cideries and tasting rooms are mostly on the east side of the city.
+* [Rev Nat's](http://reverendnatshardcider.com/) is reachable by streetcar across the river
+* [Cider Riot](http://ciderriot.com/) is the place to go if you like your cider to be English punk-themed.
+##### Distilleries
+Close-in industrial Southeast is home to [Distillery Row](http://www.distilleryrowpdx.com), with more distilleries
+within a few blocks of each other than you could responsibly visit in a day. In NW Portland, [Bull Run](http://bullrundistillery.com)'s whiskeys, [Clear Creek](http://www.clearcreekdistillery.com)'s brandies, and [Aria](http://www.ariagin.com)'s gin are in a small radius reachable from the hotel by streetcar.
 
 #### Unique Places
 * [Saturday Market](http://www.portlandsaturdaymarket.com) (if you stay Saturday morning)
