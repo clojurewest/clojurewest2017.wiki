@@ -25,7 +25,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 ### Wombats: The New BattleBots
 
 * **Hosted by:** [Emily Seibert](https://github.com/emilyseibert)
-* **Description:** I created a game along with two other developers that has a hefty Clojure stack: Datomic, AWS Lambda, Canvas and Re-frame. Join for a demo and an overview of our architecture! 
+* **Description:** I created a game along with two other developers that has a hefty Clojure stack: Datomic, AWS Lambda, Canvas and Re-frame. Players script their own AI algorithms to battle it out in an arena. Join for a demo and an overview of our architecture! 
 * **Interest:** @puredanger
 
 <a name="compilers"/>
