@@ -86,3 +86,16 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * **Hosted by:** [Alex Miller](https://twitter.com/puredanger)
 * **Description:** Open discussion and Q&A about spec - how are you using it and what are your comments and questions. Note: this is *not* a talk.
 *  **Interest:** 
+
+### Getting Up and Running with ClojureScript
+
+* **Hosted by:** [Peter Schuck](https://github.com/spinningtopsofdoom)
+* **Description:** A guide on setting up a ClojureScript project and building a comfortable development environment. Feel free to ask for help with your ClojureScript project Topics will include
+
+* REPL's
+* ClojureScript's compiler options
+* Tooling
+* Debugging
+* Profiling ClojureScript
+
+* **Interest:**
