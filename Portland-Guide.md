@@ -81,6 +81,7 @@ within a few blocks of each other than you could responsibly visit in a day. In 
 * [Oregon Zoo](http://www.oregonzoo.org)
 * [Oregon Museum of Science and Industry](http://www.omsi.edu) (great for kids)
 * [Mt. Tabor Park](https://www.portlandoregon.gov/parks/finder/index.cfm?PropertyID=275&action=ViewPark)
+* The [Portland Timbers](http://timbers.com) are playing at home Sunday at 6:00 pm; tickets are perpetually sold out but available on the secondary market through apps like SeatGeek
 * Other Ideas:
   * Crystal Springs Rhododendron Garden
   * Leach Botanical Garden
