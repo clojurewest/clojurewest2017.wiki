@@ -10,7 +10,7 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 
 PLEASE DO NOT CHANGE - email events@cognitect.com
 
-| Time | Grand Ballroom 1 | Grand Ballroom 2 | Room 3 (no a/v) |
+| Time | Grand Ballroom 1 | Grand Ballroom 2 | Parlors BC (no a/v) |
 |--:|:--:|:--:|:--:|
 |7:30 pm| [Machine Learning in Clojure with Cortex](#cortex) | [Little Compilers in Clojure](#compilers) | [Let's Grow the Clojure Community](#grow) |
 |8:30 pm| [Lumo](#lumo) | [spec](#spec) | (cont, if necessary) |
