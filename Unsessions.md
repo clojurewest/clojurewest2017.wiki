@@ -20,29 +20,33 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 ## Proposals
 
-### Wombats: The New BattleBots
 <a name="wombats"/>
+
+### Wombats: The New BattleBots
 
 * **Hosted by:** [Emily Seibert](https://github.com/emilyseibert)
 * **Description:** I created a game along with two other developers that has a hefty Clojure stack: Datomic, AWS Lambda, Canvas and Re-frame. Join for a demo and an overview of our architecture! 
 * **Interest:** @puredanger
 
-### Little Compilers in Clojure
 <a name="compilers"/>
+
+### Little Compilers in Clojure
 
 * **Hosted by:** [Brian Beckman](https://twitter.com/lorentzframe)
 * **Description:** Let's talk about good idioms and techniques for little compilers. I have an example for Yakindu-to-C.
 * **Interest:** Add your ID here if interested
 
-### [Let’s Grow the Clojure Community](http://2017.clojurewest.org/grow-the-clojure-community/)
 <a name="grow"/>
+
+### [Let’s Grow the Clojure Community](http://2017.clojurewest.org/grow-the-clojure-community/)
 
 * **Hosted by:** [Kim Crayton](https://twitter.com/KimCrayton1)
 * **Description:** "Let’s come together and discuss how we can attract more people to programming in general and Clojure specifically. Learn strategies that you can use to build the Clojure community in your own backyard and beyond." An opportunity to continue the conversation that was started at that day's panel discussion.
 * **Interest:** @puredanger
 
-### [Lumo](https://github.com/anmonteiro/lumo): a full-blown ClojureScript environment on Node.js
 <a name="lumo"/>
+
+### [Lumo](https://github.com/anmonteiro/lumo): a full-blown ClojureScript environment on Node.js
 
 * **Hosted by:** [António Monteiro](https://twitter.com/anmonteiro90)
 * **Description:** ClojureScript ships with optional compiler self-hosting since late 2015. Bootstrapping the compiler represents the next giant leap in Clojure’s reach, allowing it to run in previously inaccessible environments. 
@@ -52,15 +56,17 @@ I have recently [released](https://anmonteiro.com/2016/11/the-fastest-clojure-re
 I'd like to go over some basic Lumo features, how it integrates in the current ecosystem and how it could benefit a Clojure(Script) developer's workflow, as well as delve a little deeper into what powers Lumo and makes it so fast to boot: techniques such as heap snapshotting, bundling the single binary, and its usage of the self-hosted compiler. If we have time, I'll also share my plans for its future.
 * **Interest:** @tony.kay @timothypratley @jreighley @thos37 @hby
 
-### Machine Learning in Clojure with Cortex
 <a name="cortex"/>
+
+### Machine Learning in Clojure with Cortex
 
 * **Hosted by:** Team ThinkTopic
 * **Description:** Cortex is a new open source library that brings GPU accelerated deep neural networks to Clojure.  In this unsession we will do a short demo of training and using a neural network, and then we can talk about machine learning with the group, get example projects running on your own machines, and discuss the project roadmap over beers.
 * **Interest:** @hby @puredanger
 
-### Missing Pieces
 <a name="missingpieces"/>
+
+### Missing Pieces
 
 * **Hosted by:** [Michael Gaare](https://github.com/mgaare)
 * **Description:** Clojure has a pretty great ecosystem, but it's far from complete! Let's have a discussion about what's missing and maybe kick around some ideas about how we could fill in those gaps. Some things that come to mind:
@@ -73,8 +79,9 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 
 * **Interest:** @scriptor @hby @puredanger
 
-### Clojure spec
 <a name="spec"/>
+
+### Clojure spec
 
 * **Hosted by:** [Alex Miller](https://twitter.com/puredanger)
 * **Description:** Open discussion and Q&A about spec - how are you using it and what are your comments and questions. Note: this is *not* a talk.
