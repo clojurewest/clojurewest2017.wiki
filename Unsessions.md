@@ -5,15 +5,16 @@ This wiki page is for suggestions for Clojure/west 2017 "Unsessions". Unsessions
 * Equipment: Projectors and screens will be available in all but the last room
 
 ---
-## Template
 
+## Schedule
 
-<a name="anchor"/>
-### Title
+PLEASE DO NOT CHANGE - email events@cognitect.com
 
-* **Hosted by:** ...
-* **Description:** ...
-* **Interest:** Add your ID here if interested
+| Time | Room 1 | Room 2 | Room 3 (no a/v) |
+|--:|:--:|:--:|:--:|:--:|
+|7:30 pm| [Machine Learning in Clojure with Cortex](#cortex) | [Little Compilers in Clojure](#compilers) | [Let's Grow the Clojure Community](#grow) |
+|8:30 pm| [Lumo](#lumo) | [spec](#spec) |  |
+|9:30 pm| [Wombats: The New BattleBots](#wombats) | OPEN | [Missing Pieces](#missingpieces) |
 
 ---
 
