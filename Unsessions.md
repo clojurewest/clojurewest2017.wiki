@@ -14,7 +14,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 |--:|:--:|:--:|:--:|
 |7:30 pm| [Machine Learning in Clojure with Cortex](#cortex) | [Little Compilers in Clojure](#compilers) | [Let's Grow the Clojure Community](#grow) |
 |8:30 pm| [Lumo](#lumo) | [spec](#spec) | (cont, if necessary) |
-|9:30 pm| [Wombats: The New BattleBots](#wombats) | OPEN | [Missing Pieces](#missingpieces) |
+|9:30 pm| [Wombats: The New BattleBots](#wombats) | [Getting Up and Running with ClojureScript](#upandrunning) | [Missing Pieces](#missingpieces) |
 
 ---
 
@@ -86,6 +86,8 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * **Hosted by:** [Alex Miller](https://twitter.com/puredanger)
 * **Description:** Open discussion and Q&A about spec - how are you using it and what are your comments and questions. Note: this is *not* a talk.
 *  **Interest:** 
+
+<a name="upandrunning"/>
 
 ### Getting Up and Running with ClojureScript
 
