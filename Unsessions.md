@@ -98,4 +98,4 @@ I'd like to go over some basic Lumo features, how it integrates in the current e
 * Debugging
 * Profiling ClojureScript
 
-* **Interest:**
+* **Interest:** jreighley
