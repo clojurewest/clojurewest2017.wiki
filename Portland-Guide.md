@@ -59,6 +59,11 @@ in most bars, but cideries and tasting rooms are mostly on the east side of the 
 ##### Distilleries
 Close-in industrial Southeast is home to [Distillery Row](http://www.distilleryrowpdx.com), with more distilleries
 within a few blocks of each other than you could responsibly visit in a day. In NW Portland, [Bull Run](http://bullrundistillery.com)'s whiskeys, [Clear Creek](http://www.clearcreekdistillery.com)'s brandies, and [Aria](http://www.ariagin.com)'s gin are in a small radius reachable from the hotel by streetcar.
+##### Cocktails
+* [Clyde Common](http://clydecommon.com/) on SW Stark & 10th is a finalist for this year's James Beard award for outstanding bar program.
+* [Pepe Le Moko](http://pepelemokopdx.com) just around the corner is a neat basement cocktail bar with excellent classic and tiki-themed drinks.
+* [Kask](http://www.superbitepdx.com/kask/) on SW 12th & Alder has a great inventive cocktail list, with the bonus of having bar snacks provided by Superbite next door.
+* If you want to venture further afield, [Hale Pele](http://halepele.com) on NE Broadway is a modern reimagination of mid-century tiki bars.
 
 #### Unique Places
 * [Saturday Market](http://www.portlandsaturdaymarket.com) (if you stay Saturday morning)
