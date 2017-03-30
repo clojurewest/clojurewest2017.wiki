@@ -63,6 +63,7 @@ within a few blocks of each other than you could responsibly visit in a day. In 
 * [Clyde Common](http://clydecommon.com/) on SW Stark & 10th is a finalist for this year's James Beard award for outstanding bar program.
 * [Pepe Le Moko](http://pepelemokopdx.com) just around the corner is a neat basement cocktail bar with excellent classic and tiki-themed drinks.
 * [Kask](http://www.superbitepdx.com/kask/) on SW 12th & Alder has a great inventive cocktail list, with the bonus of having bar snacks provided by Superbite next door.
+* If you are into whiskey, the [Multnomah Whiskey Library](https://mwlpdx.com) can be a little tough to get into but worth it.
 * If you want to venture further afield, [Hale Pele](http://halepele.com) on NE Broadway is a modern reimagination of mid-century tiki bars.
 
 #### Unique Places
