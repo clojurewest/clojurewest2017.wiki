@@ -34,7 +34,7 @@ PLEASE DO NOT CHANGE - email events@cognitect.com
 
 * **Hosted by:** [Brian Beckman](https://twitter.com/lorentzframe)
 * **Description:** Let's talk about good idioms and techniques for little compilers. I have an example for Yakindu-to-C.
-* **Interest:** @alandipert @mtm
+* **Interest:** @alandipert @mtm @ldenman
 
 <a name="grow"/>
 
